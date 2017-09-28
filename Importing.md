@@ -2,7 +2,12 @@
 The method to open files in Iris is by importing them. This can be found in the side bar by clicking 'Menu'. Below each type of importer is noted, although for some files there are a few notes about how the files are imported which you should be aware of when using Iris.
 
 ## STL
-Both ASCII and Binary STL files are supported in Iris.
+STL is a very common 3D format and was therefore the first format supported by Iris. There are ASCII and Binary file formats, which Iris supports.
+
+| 'stl' File Format | Status |
+|-------------------|--------|
+| ASCII             | Full   |
+| Binary            | Full   |
 
 ## Notes
 Iris has shown some trouble with very large binary stl files, so use with caution.
